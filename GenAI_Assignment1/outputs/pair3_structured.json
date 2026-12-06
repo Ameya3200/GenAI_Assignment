@@ -1,0 +1,12 @@
+{
+  "pair_id": "Dharap-pair3",
+  "strategy": "structured",
+  "provider": "gemini",
+  "model": "gemini-3.8-flash",
+  "prediction": {
+    "conflicting_claim": "Learned cost models outperform traditional cost models in selecting superior query execution plans.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A integrates learned cost models into Microsoft's SCOPE optimizer (CLEO) and reports that 70% of the resulting plan changes lead to substantial improvements in latency and resource usage over traditional models. In contrast, Paper B benchmarks seven state-of-the-art learned cost models across core query optimization tasks (join ordering, access path selection, and operator selection) and finds that traditional cost models often still outperform learned models in actual plan quality despite lower prediction accuracy."
+  },
+  "raw_output": "{\n  \"conflicting_claim\": \"Learned cost models outperform traditional cost models in selecting superior query execution plans.\",\n  \"conflict_type\": \"contradictory_results\",\n  \"explanation\": \"Paper A integrates learned cost models into Microsoft's SCOPE optimizer (CLEO) and reports that 70% of the resulting plan changes lead to substantial improvements in latency and resource usage over traditional models. In contrast, Paper B benchmarks seven state-of-the-art learned cost models across core query optimization tasks (join ordering, access path selection, and operator selection) and finds that traditional cost models often still outperform learned models in actual plan quality despite lower prediction accuracy.\"\n}"
+}

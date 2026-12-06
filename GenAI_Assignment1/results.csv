@@ -1,0 +1,10 @@
+pair,strategy,gold_type,pred_type,type_correct,claim_match_manual,explanation_score_1to5,notes
+pair1,zero_shot,scope_mismatch,contradictory_results,FALSE,partial,2,Claim captured partially; explanation has omissions or overgeneralization.
+pair1,structured,scope_mismatch,scope_mismatch,TRUE,partial,4,Claim captured partially; explanation has omissions or overgeneralization.
+pair1,few_shot,scope_mismatch,contradictory_results,FALSE,partial,2,Claim captured partially; explanation has omissions or overgeneralization.
+pair2,zero_shot,methodological_disagreement,contradictory_results,FALSE,partial,2,Claim captured partially; explanation has omissions or overgeneralization.
+pair2,structured,methodological_disagreement,scope_mismatch,FALSE,partial,3,Claim captured partially; explanation has omissions or overgeneralization.
+pair2,few_shot,methodological_disagreement,contradictory_results,FALSE,partial,2,Claim captured partially; explanation has omissions or overgeneralization.
+pair3,zero_shot,methodological_disagreement,contradictory_results,FALSE,partial,2,Claim captured partially; explanation has omissions or overgeneralization.
+pair3,structured,methodological_disagreement,contradictory_results,FALSE,partial,3,Claim captured partially; explanation has omissions or overgeneralization.
+pair3,few_shot,methodological_disagreement,contradictory_results,FALSE,partial,2,Claim captured partially; explanation has omissions or overgeneralization.

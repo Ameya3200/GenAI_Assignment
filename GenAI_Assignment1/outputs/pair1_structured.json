@@ -1,0 +1,12 @@
+{
+  "pair_id": "Dharap-pair1",
+  "strategy": "structured",
+  "provider": "gemini",
+  "model": "gemini-3.8-flash",
+  "prediction": {
+    "conflicting_claim": "Zero-shot AI-generated text detectors are reliable and effective at identifying LLM-generated text.",
+    "conflict_type": "scope_mismatch",
+    "explanation": "Paper A demonstrates that probability-curvature-based zero-shot detection (DetectGPT) achieves high discriminative power under standard conditions, reaching an AUROC of 0.95 on GPT-NeoX text. In contrast, Paper B evaluates detectors under practical adversarial prompting, domain shifts, and realistic deployment thresholds, showing that performance drops drastically (TPR@0.01 FPR as low as 0%). The apparent conflict arises from differing evaluation scopes, as Paper A assesses broad threshold-independent discriminability in non-adversarial settings, while Paper B tests robustness against evasion and strict low-false-positive constraints."
+  },
+  "raw_output": "{\n  \"conflicting_claim\": \"Zero-shot AI-generated text detectors are reliable and effective at identifying LLM-generated text.\",\n  \"conflict_type\": \"scope_mismatch\",\n  \"explanation\": \"Paper A demonstrates that probability-curvature-based zero-shot detection (DetectGPT) achieves high discriminative power under standard conditions, reaching an AUROC of 0.95 on GPT-NeoX text. In contrast, Paper B evaluates detectors under practical adversarial prompting, domain shifts, and realistic deployment thresholds, showing that performance drops drastically (TPR@0.01 FPR as low as 0%). The apparent conflict arises from differing evaluation scopes, as Paper A assesses broad threshold-independent discriminability in non-adversarial settings, while Paper B tests robustness against evasion and strict low-false-positive constraints.\"\n}"
+}

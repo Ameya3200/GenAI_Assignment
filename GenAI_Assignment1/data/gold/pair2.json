@@ -1,0 +1,21 @@
+{
+  "pair_id": "Dharap-pair2",
+  "domain": "computer science / medical imaging",
+  "paper_a": {
+    "title": "COVID-Net: A tailored deep convolutional neural network design for detection of COVID-19 cases from chest X-ray images",
+    "authors": "Linda Wang, Zhong Qiu Lin, Alexander Wong",
+    "year": 2020,
+    "doi_or_url": "https://doi.org/10.1038/s41598-020-76550-z"
+  },
+  "paper_b": {
+    "title": "Discovery of a Generalization Gap of Convolutional Neural Networks on COVID-19 X-Rays Classification",
+    "authors": "Kaoutar Ben Ahmed, Gregory M. Goldgof, Rahul Paul, Dmitry B. Goldgof, Lawrence O. Hall",
+    "year": 2021,
+    "doi_or_url": "https://doi.org/10.1109/ACCESS.2021.3079716"
+  },
+  "conflicting_claim": "High COVID-19 classification performance of a CNN on a held-out chest X-ray test set indicates that the model will detect COVID-19 reliably on images from new hospitals or data sources.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Experimental results, Quantitative analysis, with Tables 1-3: COVID-Net reaches 93.3% test accuracy (Table 1), 91.0% COVID-19 sensitivity (Table 2) and 98.9% COVID-19 positive predictive value (Table 3) on the COVIDx test dataset, which is built by combining five public repositories. The authors call it 'by no means a production-ready solution'. Figure 7 shows GSInquire explainability examples (critical factors) and is relevant only as a contrast to Paper B's confounder argument.",
+  "evidence_b": "Experimental Results and Discussion, Figure 5 and abstract: Fine-tuned ResNet-50. In Data Split 1 (V2-COV19-NII Germany for COVID-19, NIH for pneumonia) AUC is 1.00 on held-out data from seen sources and 0.38 on unseen sources (worse than random); in Data Split 2 (BIMCV Spain and PadChest) it is 0.96 vs 0.63. Table 3: training on a mixture of all sources and testing on held-out data from the same sources gives 98.1% accuracy and 0.997 AUC. Table 1 of Paper B reviews published studies and reports that most used same-source or mixed-source splits. The Limitations section says the cause cannot be attributed conclusively to data-source differences.",
+  "explanation": "The disagreement is about evaluation methodology. Paper A reports strong results for COVID-Net on a held-out COVIDx test set, which does not show performance on independent hospitals. Paper B tests other CNNs (e.g. ResNet-50, not COVID-Net) and finds that performance falls sharply on external sources not seen in training, so strong in-distribution results do not guarantee external generalization. Paper B suggests source-specific confounders as a cause, but acknowledges that its experiments cannot establish the cause conclusively."
+}

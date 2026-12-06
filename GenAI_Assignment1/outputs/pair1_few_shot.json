@@ -1,0 +1,12 @@
+{
+  "pair_id": "Dharap-pair1",
+  "strategy": "few_shot",
+  "provider": "gemini",
+  "model": "gemini-3.8-flash",
+  "prediction": {
+    "conflicting_claim": "Zero-shot machine-generated text detectors can reliably and effectively identify LLM-generated text.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A reports that zero-shot probability curvature detection (DetectGPT) achieves high discriminative accuracy, reaching up to 0.95 AUROC on generated articles. In contrast, Paper B evaluates popular zero-shot and trained detectors across unseen domains and adversarial prompting, finding that they perform poorly with true positive rates dropping as low as 0% under strict false positive constraints. Consequently, the two papers reach opposing conclusions regarding the practical reliability and effectiveness of LLM text detection methods."
+  },
+  "raw_output": "{\"conflicting_claim\": \"Zero-shot machine-generated text detectors can reliably and effectively identify LLM-generated text.\",\n \"conflict_type\": \"contradictory_results\",\n \"explanation\": \"Paper A reports that zero-shot probability curvature detection (DetectGPT) achieves high discriminative accuracy, reaching up to 0.95 AUROC on generated articles. In contrast, Paper B evaluates popular zero-shot and trained detectors across unseen domains and adversarial prompting, finding that they perform poorly with true positive rates dropping as low as 0% under strict false positive constraints. Consequently, the two papers reach opposing conclusions regarding the practical reliability and effectiveness of LLM text detection methods.\"}"
+}

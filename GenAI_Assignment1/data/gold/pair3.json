@@ -1,0 +1,21 @@
+{
+  "pair_id": "Dharap-pair3",
+  "domain": "computer science / databases",
+  "paper_a": {
+    "title": "Cost Models for Big Data Query Processing: Learning, Retrofitting, and Our Findings",
+    "authors": "Tarique Siddiqui, Alekh Jindal, Shi Qiao, Hiren Patel, Wangchao Le",
+    "year": 2020,
+    "doi_or_url": "https://doi.org/10.1145/3318464.3380584"
+  },
+  "paper_b": {
+    "title": "How Good are Learned Cost Models, Really? Insights from Query Optimization Tasks",
+    "authors": "Roman Heinrich, Manisha Luthra, Johannes Wehrstein, Harald Kornmayer, Carsten Binnig",
+    "year": 2025,
+    "doi_or_url": "https://doi.org/10.1145/3725309"
+  },
+  "conflicting_claim": "Learned cost models, which predict query costs more accurately than traditional cost models, lead to better query optimization decisions and execution performance.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 6 (Experiments): Cleo integrates learned cost models into Microsoft's SCOPE optimizer. Abstract and Section 6.2: learned models are 2 to 3 orders of magnitude more accurate and 20x more correlated with runtimes than the default model (Section 6.2 gives median error about 8-10x lower and 95th-percentile error about 1000x lower). Table 8 (all jobs, four clusters): learned correlation 0.74 to 0.83 vs 0.05 to 0.15 for the default model. Section 6.6.1: 17 production jobs with plan changes (from one virtual cluster) were executed; latency improved for 12 (70%) and worsened for the other 5 (30%). Section 6.6.2 (TPC-H): 6 queries changed plans, 4 improved latency and processing time, 1 improved latency only, and Q17 regressed. Section 6.7 states that the latency implications are 'more nuanced' than the accuracy gains.",
+  "evidence_b": "Introduction (Figure 1) and Section 4 (Task 1: Join ordering), with Sections 5 and 6 covering access path and physical operator selection: seven learned cost models (Flat Vector, MSCN, E2E, QPP-Net, QueryFormer, Zero-Shot, DACE; Cleo is not among them) are compared with PostgreSQL's cost model. LCMs predict cost more accurately on an unseen IMDB dataset, but in join ordering on JOB-Light none of them selects better plans than PostgreSQL: total selected runtime is 510 s for PostgreSQL and up to 832 s for the LCMs. The authors report that the traditional model often outperforms LCMs in these tasks.",
+  "explanation": "Siddiqui et al. show that learned cost models are far more accurate than SCOPE's default model and that most of the production jobs with changed plans ran faster (12 of 17), though 5 got slower and the authors call the latency effects 'more nuanced'. Heinrich et al. find that learned cost models with better prediction accuracy often do not select better plans than PostgreSQL's traditional model, for example 832 s vs 510 s total runtime on JOB-Light join ordering. The conflict is largely one of scope: the systems (a production big-data optimizer vs relational benchmarks), the workloads, the models (Cleo vs seven other learned models) and the evaluation (end-to-end runtime of a few changed plans vs systematic plan selection across tasks) all differ, and Heinrich et al. do not test Cleo. The pair therefore suggests that accuracy gains do not reliably translate into better plans, rather than showing a direct contradiction."
+}

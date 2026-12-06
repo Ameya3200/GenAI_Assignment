@@ -1,0 +1,12 @@
+{
+  "pair_id": "Dharap-pair2",
+  "strategy": "structured",
+  "provider": "gemini",
+  "model": "gemini-3.8-flash",
+  "prediction": {
+    "conflicting_claim": "Deep convolutional neural networks can reliably and accurately detect COVID-19 from chest X-ray images by learning clinically relevant features.",
+    "conflict_type": "scope_mismatch",
+    "explanation": "Paper A finds that a tailored deep CNN achieves strong diagnostic capability and relies on relevant image features when evaluated within the pooled COVIDx benchmark dataset. In contrast, Paper B reveals that while models reach an AUC of 1.00 on seen data sources, performance drops to an AUC of 0.38 on unseen external sources due to models learning source-specific confounders rather than generalizable pathology. This discrepancy arises from a difference in testing scope between within-dataset (seen sources) evaluation and cross-site out-of-distribution (unseen sources) evaluation."
+  },
+  "raw_output": "{\n  \"conflicting_claim\": \"Deep convolutional neural networks can reliably and accurately detect COVID-19 from chest X-ray images by learning clinically relevant features.\",\n  \"conflict_type\": \"scope_mismatch\",\n  \"explanation\": \"Paper A finds that a tailored deep CNN achieves strong diagnostic capability and relies on relevant image features when evaluated within the pooled COVIDx benchmark dataset. In contrast, Paper B reveals that while models reach an AUC of 1.00 on seen data sources, performance drops to an AUC of 0.38 on unseen external sources due to models learning source-specific confounders rather than generalizable pathology. This discrepancy arises from a difference in testing scope between within-dataset (seen sources) evaluation and cross-site out-of-distribution (unseen sources) evaluation.\"\n}"
+}
